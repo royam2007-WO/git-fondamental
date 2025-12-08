@@ -1,2 +1,4 @@
 azertyuiopqsdfghjklmwxcvbn
 nbvcxwmlkjhgfdsqpoiuytreza
+azerty
+azertyui
